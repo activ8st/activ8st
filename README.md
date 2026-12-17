@@ -1,26 +1,31 @@
-# Hi, I'm Niki 👋
+# Hi, I'm Niki
 
-Student in **Tecnologie dei Sistemi Informatici** @ University of Bologna  
- Interested in **IT systems, data analysis, automation and applied AI**  
- Italy
----
-## What I'm working on
-- University and internship projects in IT and software systems  
-- Applications involving data management and system integration  
-- Exploring practical uses of AI to support analysis and automation  
----
-## Skills & Interests
-- Programming & software fundamentals  
-- Databases and data handling  
-- IT systems and infrastructures  
-- Process automation  
-- Applied artificial intelligence (learning & experimentation)
----
+I'm a student in **Tecnologie dei Sistemi Informatici** at the University of Bologna, interested in understanding how software works in real projects and how it can be made more reliable and secure.
+
+I recently completed a cybersecurity internship at a company based in Cesena, where I worked on web application security, API testing and security automation. I have also worked on a mobile application project developed with Kotlin in a different professional environment.
+
+## What I like working on
+
+- Web and API security
+- Security automation and vulnerability assessment
+- Backend logic and system integration
+- Data analysis and practical uses of AI
+- Mobile development with Kotlin
+
+## Projects and experience
+
+Most of my projects start from a practical question: how does this system work, what can go wrong, and how can it be improved? I use GitHub to keep my notes, experiments and small tools organised while I learn.
+
+Some of the topics I am currently exploring include DAST, authentication and authorization, API behaviour, business logic and security testing in controlled environments.
+
+## Technologies
+
+Python · C# · .NET · JavaScript · Kotlin · REST APIs · SQL · Git
+
 ## Currently learning
-- Advanced data analysis techniques  
-- System integration and backend logic  
-- AI tools applied to real-world problems  
 
----
+I am improving my skills in application security, backend development, software testing and the design of tools that make technical checks easier to reproduce.
 
-📫 Contact: **nikihammond04@gmail.com**
+## Contact
+
+You can reach me at **nikihammond04@gmail.com**.
